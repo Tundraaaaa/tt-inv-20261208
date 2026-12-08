@@ -1,40 +1,35 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
-  wokwi_id: "482814944303722497" # Set this to the ID of your Wokwi project (the number from the project's URL)
-  title: "Tiny Tapeout INV 20261208" # Project title
-  author: "lzx" # Your name
-  discord: "" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description: "Inverters" # One line description of what your project does
-  language: "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
-  clock_hz: 0 # Clock frequency in Hz (or 0 if not applicable)
+  wokwi_id: "482814944303722497"
+  title: "Tiny Tapeout INV 20261208"
+  author: "lzx"
+  discord: ""
+  description: "Four inverters and four pass-through signals shown on a seven-segment display"
+  language: "Wokwi"
+  clock_hz: 0
+  tiles: "1x1"
 
-  # How many tiles your design occupies? A single tile is about 340x160 uM.
-  tiles: "1x1" # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
-
-# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
-# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+# Each switch input maps to the same-numbered output. Outputs 0-3 are inverted.
+# Outputs 0-7 drive display segments A-G and DP in the Wokwi circuit.
 pinout:
-  # Inputs
   ui[0]: "in1"
   ui[1]: "in2"
   ui[2]: "in3"
   ui[3]: "in4"
-  ui[4]: ""
-  ui[5]: ""
-  ui[6]: ""
-  ui[7]: ""
+  ui[4]: "in5"
+  ui[5]: "in6"
+  ui[6]: "in7"
+  ui[7]: "in8"
 
-  # Outputs
   uo[0]: "A"
   uo[1]: "B"
   uo[2]: "C"
   uo[3]: "D"
-  uo[4]: ""
-  uo[5]: ""
-  uo[6]: ""
-  uo[7]: ""
+  uo[4]: "E"
+  uo[5]: "F"
+  uo[6]: "G"
+  uo[7]: "DP"
 
-  # Bidirectional pins
   uio[0]: ""
   uio[1]: ""
   uio[2]: ""
@@ -44,5 +39,4 @@ pinout:
   uio[6]: ""
   uio[7]: ""
 
-# Do not change!
 yaml_version: 6
